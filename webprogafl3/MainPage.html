@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" src="style.css">
+</head>
+<body>
+    
+    
+    <div class="carousel relative w-4/5 max-w-[300px] max-h-[300px] overflow-hidden rounded-[10px] shadow-md mx-auto mt-10">
+        <div class="img-wrap flex transition-transform duration-500 ease-in-out">
+            <img class="w-full h-auto flex-shrink-0" src="assets\fuad.jpg"alt="Image 1">
+            <img class="w-full h-auto flex-shrink-0" src="assets\images.jpg"alt="Image 1">
+            <img class="w-full h-auto flex-shrink-0" src="assets\nasir.jpg"alt="Image 1">
+        </div>
+        <button class="btn prev absolute top-1/2 translate-y-1/2 left-2.5 bg-black/50 cursor-pointer z-10">prev</button>
+        <button class="btn next absolute top-1/2 translate-y-1/2 right-2.5 bg-black/50 cursor-pointer z-10">next</button>
+    </div>
+
+    <script rel="script" src="script.js"></script>
+</body>
+</html>
